@@ -875,6 +875,84 @@ img {
   margin: 0 0 22px;
 }
 
+.difference-band {
+  grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.8fr);
+  align-items: start;
+}
+
+.difference-heading {
+  position: sticky;
+  top: 110px;
+}
+
+.difference-heading h2 {
+  margin-bottom: 18px;
+}
+
+.difference-heading > p:last-child {
+  max-width: 300px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.comparison-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.comparison-card {
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.comparison-safe {
+  border-left: 3px solid #93e0a3;
+}
+
+.comparison-risk {
+  border-left: 3px solid #ff7a7e;
+}
+
+.comparison-neutral {
+  border-left: 3px solid #e8a85a;
+}
+
+.comparison-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #f3c485;
+}
+
+.comparison-card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.comparison-card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13.5px;
+}
+
+.comparison-card li + li {
+  margin-top: 6px;
+}
+
+.difference-band > .text-link {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 20px;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -1182,6 +1260,12 @@ img {
   .difference-band,
   .tell-section {
     grid-template-columns: 1fr;
+  }
+  .difference-heading {
+    position: static;
+  }
+  .difference-band > .text-link {
+    grid-column: 1;
   }
   .hero-bottom-bar {
     flex-direction: column;
